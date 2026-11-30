@@ -6,11 +6,11 @@ import './mobilecrane.css'
 const cranes = [
   { tonnage: '550 Ton', type: 'All Terrain Crane', category: 'all-terrain', image: '/MobileCraneRental/tonnage/550-ton.webp' },
   { tonnage: '500 Ton', type: 'All Terrain Crane', category: 'all-terrain', image: '/MobileCraneRental/tonnage/500-ton.webp' },
-  { tonnage: '450 Ton', type: 'All Terrain Crane', category: 'all-terrain', image: '/MobileCraneRental/tonnage/450-ton.webp' },
+  { tonnage: '450 Ton', type: 'All Terrain Crane', category: 'all-terrain', image: '/450 Ton new im.webp' },
   { tonnage: '400 Ton', type: 'All Terrain Crane', category: 'all-terrain', image: '/MobileCraneRental/tonnage/400-ton.webp' },
   { tonnage: '350 Ton', type: 'All Terrain Crane', category: 'all-terrain', image: '/MobileCraneRental/tonnage/350-ton.webp' },
   { tonnage: 'LTM 1300', type: 'All Terrain Crane', category: 'all-terrain', image: '/MobileCraneRental/tonnage/ltm-1300.webp' },
-  { tonnage: '250 Ton', type: 'All Terrain Crane', category: 'all-terrain', image: '/MobileCraneRental/tonnage/250-ton.webp' },
+  { tonnage: '250 Ton', type: 'All Terrain Crane', category: 'all-terrain', image: '/250 ton new im.webp' },
   { tonnage: '220 Ton', type: 'All Terrain Crane', category: 'all-terrain', image: '/MobileCraneRental/tonnage/220-ton.webp' },
   { tonnage: '200 Ton', type: 'Truck Mounted Crane', category: 'truck-mounted', image: '/MobileCraneRental/tonnage/200-ton.webp' },
   { tonnage: '160 Ton', type: 'All Terrain Crane', category: 'all-terrain', image: '/MobileCraneRental/tonnage/160-ton.webp' },
@@ -28,7 +28,7 @@ const filters = [
 ]
 
 const services = [
-  '50–550 tonne lifting capacity',
+  '25–550 tonne lifting capacity',
   'All-terrain and truck-mounted mobile cranes',
   'Experienced crane operators and rigging crews',
   'Site surveys, lift planning and permit coordination',
@@ -58,7 +58,7 @@ const applications = [
 const reasons = [
   {
     title: '15 crane models',
-    text: 'Mobile crane options from 50 to 550 tonnes.',
+    text: 'Mobile crane options from 25 to 550 tonnes.',
   },
   {
     title: 'Experienced operators',
@@ -85,7 +85,7 @@ const reasons = [
 const faqs = [
   {
     q: 'What mobile crane capacities are available?',
-    a: 'Our fleet includes all-terrain and truck-mounted mobile cranes ranging from 50 to 550 tonnes, subject to availability.',
+    a: 'Our fleet includes all-terrain and truck-mounted mobile cranes ranging from 25 to 550 tonnes, subject to availability.',
   },
   {
     q: 'Do mobile crane rentals include operators?',
@@ -126,7 +126,7 @@ export default function MobileCraneRental() {
             <span className="mcr-badge">Mobile Crane Rental · Dubai, UAE</span>
             <h1>Mobile Crane Rental<br /><em>in Dubai</em></h1>
             <p className="mcr-hero-lead">
-              All-terrain and truck-mounted cranes from 50 to 550 tonnes, with experienced
+              All-terrain and truck-mounted cranes from 25 to 550 tonnes, with experienced
               operators and 24/7 support across Dubai and the UAE.
             </p>
             <div className="mcr-hero-actions">
@@ -139,12 +139,12 @@ export default function MobileCraneRental() {
           <div className="mcr-hero-media">
             <div className="mcr-hero-frame">
               <img
-                src="/MobileCraneRental/mobile-crane-hero.webp"
-                alt="BVM mobile crane available for rental in Dubai"
+                src="/Main hero Mobile.jpg"
+                alt="Mobile crane available for rental in Dubai"
               />
             </div>
             <div className="mcr-hero-plate">
-              <strong>50–550<span>t</span></strong>
+              <strong>25–550<span>t</span></strong>
               <small>Lifting capacity</small>
             </div>
             <span className="mcr-hero-caption">All terrain · Truck mounted</span>
@@ -155,7 +155,7 @@ export default function MobileCraneRental() {
       <div className="container mcr-stats-wrap">
         <div className="mcr-stats">
           <div className="mcr-stat">
-            <strong>50–550<span>t</span></strong>
+            <strong>25–550<span>t</span></strong>
             <small>Capacity range</small>
           </div>
           <div className="mcr-stat">
@@ -177,11 +177,11 @@ export default function MobileCraneRental() {
         <div className="container mcr-intro-grid">
           <div className="mcr-intro-copy">
             <span className="mcr-eyebrow">Mobile crane rental in Dubai</span>
-            <h2>Mobile Crane Rental in Dubai – 50 to 550 Ton Cranes</h2>
+            <h2>Mobile Crane Rental in Dubai – 25 to 550 Ton Cranes</h2>
             <p>
               <Link to="/" className="mcr-text-link">Top Cranes General Transport LLC</Link> provides
               professional mobile crane rental in Dubai for construction, infrastructure, industrial
-              and heavy lifting projects. Our fleet includes 50 to 550-tonne all-terrain and
+              and heavy lifting projects. Our fleet includes 25 to 550-tonne all-terrain and
               truck-mounted cranes, supported by experienced operators, lift planning and 24/7
               operational assistance.
             </p>
@@ -202,7 +202,7 @@ export default function MobileCraneRental() {
 
           <div className="mcr-intro-media">
             <img
-              src="/MobileCraneRental/mobile-crane-2.webp"
+              src="/2nd mobile hero.jpg"
               alt="All terrain mobile crane available for rental in Dubai"
             />
             <div className="mcr-experience">

@@ -185,7 +185,7 @@ export default function RoughTerrainCranes() {
           <div className="rtc-intro-media">
             <div className="rtc-intro-frame">
               <img
-                src="/RoughTerrainCranes/rough-terrain-intro.webp"
+                src="/Rough Terrain 2nd section.jpg"
                 alt="90 tonne Grove rough terrain crane ready for an off-road lift"
                 loading="lazy"
               />
